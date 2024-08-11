@@ -1,4 +1,4 @@
-# MIME Cache Rules v.7.2.1
+#v.7.2.1
 
 **Version:** May 23, 2024
 
