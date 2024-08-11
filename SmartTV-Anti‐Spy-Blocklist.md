@@ -1,4 +1,4 @@
-# SmartTV Anti-Spy Blocklist v.1.2
+# v.1.2
 
 **Version:** August 11, 2024
 
