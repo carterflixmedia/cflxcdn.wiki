@@ -1,6 +1,6 @@
-# v.1.2
+# v.1.4
 
-**Version:** August 11, 2024
+**Version:** October 20, 2024
 
 ## Description
 This is a blocklist designed to prevent SmartTVs from sending metadata back to their manufacturers, and in some cases, to block interface ads for apps and movie services.
